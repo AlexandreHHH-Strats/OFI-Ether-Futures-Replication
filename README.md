@@ -119,6 +119,16 @@ The 95% range comes from resampling whole days 5,000 times. "Whole period" start
 
 ![Eleven markets](charts/4_eleven_markets.png)
 
+**Bybit ETH again, on QuantConnect's own data.** This rerun adds 2021 and 2022, which my files cannot cover. It finished after the video was made. Real costs, paper's settings:
+
+| Period | Trades | Profit factor | 95% range |
+|---|---|---|---|
+| 2021 to 2023 | 2,635 | 0.41 | 0.36–0.47 |
+| January 2024 to April 2026 | 7,238 | 0.34 | 0.31–0.36 |
+| Whole period, to 17 Sep 2026 | 10,618 | 0.35 | 0.33–0.38 |
+
+Each year from 2021 to 2026 loses. The walk-forward tuning reached 0.78 on 1,848 trades. Trade counts differ from the table above because the bar size was set again on the longer history.
+
 ### Letting a walk-forward choose the settings
 
 Fixed before running: settings picked from past data only, in half-year steps from 2023 (Bybit from 2025) to 2026, with holds of up to 3 hours, real costs, and at least 100 trades per half-year.
