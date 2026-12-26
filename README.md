@@ -10,7 +10,7 @@ An independent test of **Tony Li (Imperial College London), "Order Flow Imbalanc
 | R² | 0.32 | 0.34 |
 | Trades | 4,531 | 4,550 |
 | Sharpe, paper's accounting | 5.11 | 3.68 |
-| Sharpe, real price 10 minutes later, no costs | not reported | 0.85 |
+| Sharpe, real middle price at the exit, no spread or commission | not reported | 0.85 |
 | Sharpe, real bid/ask + commission | not reported this way | **-3.79** |
 
 I do not have the author's code. Where I could not reproduce a number, the error could be mine. Corrections are welcome: please open an issue.
@@ -21,7 +21,7 @@ I do not have the author's code. Where I could not reproduce a number, the error
 
 Order flow imbalance (OFI) adds up changes in the size and price of the best bid and best ask ([Cont, Kukanov and Stoikov, 2014](https://doi.org/10.1093/jjfinec/nbt003)).
 
-1. Cut the market into bars of equal dollar volume.
+1. Cut the market into bars of equal dollar volume. A bar here is a block of trading, not a fixed time: one ends each time about $27.9M of Ether futures has traded. From January 2024 to April 2026 half of them lasted under about 17 minutes, and one in twenty lasted over two hours.
 2. Sum OFI over the last 5 bars, and turn it into a z-score against the previous 200 bars.
 3. Buy when z ≥ 1, sell short when z ≤ -1.
 4. Exit when z crosses zero, after 3 bars, at a contract roll, or after 10 minutes, whichever comes first.
@@ -86,7 +86,7 @@ QuantConnect also has real Bybit quotes with sizes for 2021 and 2022. In 16 test
 
 - **The regression.** OFI explains about a third of the price move **in the same bar**.
 - **The trade list.** 4,550 trades against 4,531, with 2,296 longs and 2,254 shorts against 2,282 and 2,249.
-- **It does not predict.** Against the **next** bar, or the next 10 minutes, R² is 0.0005 or less.
+- **It does not predict.** The left chart compares a bar's order flow with the price change inside that same bar. The right chart keeps the same order flow but uses the price change of the bar after it. Against the **next** bar, or the next 10 minutes, R² is 0.0005 or less.
 
 I set the bar size to $27.9M to match the paper's bar count. Its stated rule (about 10 bars a day) gives $33.1M bars, 3,875 trades and weaker results.
 
@@ -193,6 +193,8 @@ The Nasdaq result is **a lead, not an edge**:
 - The rule it kept choosing: 3 bars, z-score 1.5, follow the flow, hold 2 to 4 hours. It needs a test on Nasdaq data from before 2021 or from the future.
 
 ### 1,920 settings against 2,544
+
+**This is a separate search.** The replication, the eleven markets and the 4-hour hold all follow the paper's rule: trade **with** the flow, with its own winning signal settings. Trading against the flow appears only where a search was allowed to choose the direction: here, and in the walk-forward tests.
 
 On CME Ether I scored the paper's full list at real costs, plus 624 settings of my own: 480 that trade **against** the flow, and 144 that hold for exactly 2, 4 or 8 hours.
 
