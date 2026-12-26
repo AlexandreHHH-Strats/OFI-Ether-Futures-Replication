@@ -27,7 +27,19 @@ Order flow imbalance (OFI) adds up changes in the size and price of the best bid
 4. Exit when z crosses zero, after 3 bars, at a contract roll, or after 10 minutes, whichever comes first.
 5. Size each trade for 15% yearly volatility on $1M.
 
-The paper chose these settings out of 1,920 on 2021 to 2023, then tested them on January 2024 to April 2026.
+### The paper's search
+
+Seven parameters, every combination: 4 × 3 × 4 × 2 × 5 × 2 × 2 = **1,920 settings**, ranked on 2021 to 2023 and then tested on January 2024 to April 2026.
+
+| Parameter | Values searched | Chosen |
+|---|---|---|
+| Bars of OFI to add up (K) | 3, 5, 10, 20 | **5** |
+| Signal strength, absolute z-score | 1.0, 1.5, 2.0 | **1.0** |
+| Longest hold, in bars (H) | 1, 3, 5, 10 | **3** |
+| Bars to compare with (lookback) | 200, 500 | **200** |
+| Time limit | 1 min, 10 min, 30 min, 1 h, 3 h | **10 min** |
+| Event filter | off, on | **off** |
+| Weekend filter | off, on | **off** |
 
 ## 2. The data
 
@@ -180,6 +192,29 @@ The Nasdaq result is **a lead, not an edge**:
 - Since publication it is 0.95, on 58 trades.
 - The rule it kept choosing: 3 bars, z-score 1.5, follow the flow, hold 2 to 4 hours. It needs a test on Nasdaq data from before 2021 or from the future.
 
+### 1,920 settings against 2,544
+
+On CME Ether I scored the paper's full list at real costs, plus 624 settings of my own: 480 that trade **against** the flow, and 144 that hold for exactly 2, 4 or 8 hours.
+
+| | Paper | Mine |
+|---|---|---|
+| Settings tried | 1,920 | 2,544 (the same 1,920 + 624) |
+| Costs | 0.16 bp per side | Real bid/ask + commission |
+| Winner on 2021 to 2023 | 5 bars, z 1.0, up to 3 bars, lookback 200, 10 min, with the flow | 10 bars, z 2.0, up to 5 bars, lookback 200, 30 min, **against** the flow |
+| Its Sharpe, 2021 to 2023 | 4.10 | 0.77 |
+| Its Sharpe, January 2024 to April 2026 | 5.11 | **-1.09** |
+
+How my 2,544 did at real costs:
+
+| Group | Settings | Sharpe above 0, 2024 to April 2026 | Above 0 in both periods |
+|---|---|---|---|
+| The paper's list | 1,920 | 45 | 11 |
+| Against the flow | 480 | 0 | 0 |
+| Fixed 2, 4 or 8 hour holds | 144 | 38 | 4 |
+| **All** | **2,544** | **83** | **15 (0.6%)** |
+
+With the paper's own accounting, 95% of its 1,920 settings are above 0 in 2024 to April 2026. At real costs, 2% are. The paper's chosen setting ranks 1,523rd of 1,920 on 2021 to 2023 at real costs.
+
 ## 7. Files
 
 | Path | What it is |
@@ -189,6 +224,7 @@ The Nasdaq result is **a lead, not an edge**:
 | `results/final_table.csv` | All markets, three pricings, five periods |
 | `results/trades_CME_ETH.csv` | All 8,093 CME Ether trades, 2021 to 2026, priced three ways |
 | `results/walk_forward_tuned.csv` | Every walk-forward run, including the ones that lost |
+| `results/all_settings_CME_ETH.csv` | All 2,544 settings on CME Ether at real costs, both periods |
 | `results/hold4h.txt`, `by_year.txt`, `qc_sharpe_by_year.csv` | Longer holds, results by year |
 | `results/logs/` | Full output per market run on my PC: regression, decay, 1,920-setting grid, costs, fills, capacity |
 | `charts/` | Figures from the video |
@@ -210,6 +246,7 @@ Run everything from the repository root.
 python code/analysis/prep_cme.py ETH
 python code/analysis/table.py ETH
 python code/analysis/run_local.py CME_ETH_paperbars
+python code/analysis/all_settings.py
 ```
 
 - **Bybit.** `python code/data_build/build.py` downloads and joins the files (Windows; many hours and a lot of bandwidth). Then run `bybit_sec.py`, `table.py` and `run_local.py` from `code/analysis/`.
