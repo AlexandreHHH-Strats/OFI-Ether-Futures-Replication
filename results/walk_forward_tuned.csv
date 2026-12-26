@@ -1,0 +1,20 @@
+market,holds,min_trades_per_half_year,trades,PF,PF_no_top5,boot90,paper_settings_PF_same_periods
+BYBIT_BTCUSDT,"up to 3 h, fixed before running",100,958,0.760,,0.66-0.87,0.308
+BYBIT_ETHUSDT,"up to 3 h, fixed before running",100,1026,0.702,,0.59-0.83,0.394
+CME_BTC,"up to 3 h, fixed before running",100,2593,0.930,,0.86-1.01,0.738
+CME_ES,"up to 3 h, fixed before running",100,1690,1.053,,0.95-1.16,0.959
+CME_ETH,"up to 3 h, fixed before running",100,1907,0.944,,0.86-1.04,0.746
+CME_GC,"up to 3 h, fixed before running",100,1440,0.972,,0.87-1.10,0.831
+CME_NQ,"up to 3 h, fixed before running",100,2070,1.032,,0.93-1.14,1.001
+CME_BTC,added 2/4/8 h fixed holds AFTER seeing the data,100,1626,0.932,0.883,0.86-1.02,0.738
+CME_ES,added 2/4/8 h fixed holds AFTER seeing the data,100,1760,1.002,0.935,0.91-1.11,0.959
+CME_ES,added 2/4/8 h fixed holds AFTER seeing the data,50,1276,1.006,0.901,0.87-1.16,0.959
+CME_ETH,added 2/4/8 h fixed holds AFTER seeing the data,100,1566,0.865,0.802,0.77-0.97,0.746
+CME_GC,added 2/4/8 h fixed holds AFTER seeing the data,100,1432,0.926,0.878,0.81-1.05,0.831
+CME_GC,added 2/4/8 h fixed holds AFTER seeing the data,50,598,0.871,0.799,0.68-1.10,0.831
+CME_NQ,added 2/4/8 h fixed holds AFTER seeing the data,100,1960,1.080,1.019,0.97-1.20,1.001
+CME_NQ,added 2/4/8 h fixed holds AFTER seeing the data,50,605,1.225,1.138,1.05-1.44,1.001
+Binance_ETH,"up to 3 h, fixed before running",100,1940,0.908,,,0.381
+Binance_BTC,"up to 3 h, fixed before running",100,978,0.76,,,0.353
+Binance_SOL,"up to 3 h, fixed before running",100,1884,0.694,,,0.466
+Binance_XRP,"up to 3 h, fixed before running",100,1884,0.765,,,0.451

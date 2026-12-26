@@ -1,0 +1,57 @@
+CME_ETH_paperbars 2h IS: all signals mean 5.9bp CI [-3.6 15.4] n1799 | non-overlap n1292 mid 4.9bp PF 1.09 | real -2.9bp PF 0.95 no5 0.89 boot 0.82-1.11 p0.26
+CME_ETH_paperbars 2h OOS: all signals mean 6.3bp CI [ 0.  12.8] n3837 | non-overlap n2023 mid 9.1bp PF 1.21 | real 3.9bp PF 1.08 no5 1.03 boot 0.96-1.23 p0.91
+CME_ETH_paperbars 4h IS: all signals mean -2.7bp CI [-17.6  11.6] n1652 | non-overlap n1013 mid -1.6bp PF 0.98 | real -9.5bp PF 0.89 no5 0.84 boot 0.75-1.06 p0.10
+CME_ETH_paperbars 4h OOS: all signals mean 10.0bp CI [ 0.9 19.2] n3687 | non-overlap n1444 mid 15.4bp PF 1.27 | real 10.4bp PF 1.17 no5 1.12 boot 1.02-1.35 p0.98
+CME_ETH_paperbars 4h after: all signals mean -1.0bp CI [-14.1  13.5] n1056 | non-overlap n449 mid -3.7bp PF 0.93 | real -8.1bp PF 0.86 no5 0.72 boot 0.65-1.13 p0.14
+CME_ETH_paperbars 4h pub: all signals mean 4.8bp CI [-9.7 21.1] n823 | non-overlap n339 mid 1.7bp PF 1.03 | real -2.7bp PF 0.95 no5 0.77 boot 0.69-1.30 p0.38
+CME_ETH_paperbars 4h all: all signals mean 4.9bp CI [-2.1 11.7] n6395 | non-overlap n2906 mid 6.5bp PF 1.10 | real 0.6bp PF 1.01 no5 0.98 boot 0.91-1.12 p0.56
+CME_ETH_paperbars 8h IS: all signals mean 11.0bp CI [-8.7 30.4] n1391 | non-overlap n706 mid 9.4bp PF 1.10 | real 1.6bp PF 1.02 no5 0.94 boot 0.83-1.23 p0.55
+CME_ETH_paperbars 8h OOS: all signals mean -3.0bp CI [-15.9  10.5] n3060 | non-overlap n920 mid 4.8bp PF 1.05 | real -0.3bp PF 1.00 no5 0.93 boot 0.83-1.19 p0.48
+CME_BTC 2h IS: all signals mean 10.6bp CI [ 1.6 19.6] n1700 | non-overlap n1273 mid 14.4bp PF 1.34 | real 8.1bp PF 1.18 no5 1.11 boot 1.00-1.39 p0.97
+CME_BTC 2h OOS: all signals mean -0.8bp CI [-4.9  3.4] n3316 | non-overlap n1942 mid 2.0bp PF 1.06 | real -2.1bp PF 0.94 no5 0.91 boot 0.84-1.06 p0.16
+CME_BTC 4h IS: all signals mean 7.7bp CI [-4.8 20.3] n1595 | non-overlap n999 mid 16.2bp PF 1.28 | real 9.8bp PF 1.16 no5 1.10 boot 0.97-1.40 p0.95
+CME_BTC 4h OOS: all signals mean -2.5bp CI [-9.4  4.2] n3156 | non-overlap n1407 mid 2.5bp PF 1.05 | real -1.5bp PF 0.97 no5 0.93 boot 0.84-1.11 p0.33
+CME_BTC 4h after: all signals mean 9.7bp CI [-2.7 22.4] n886 | non-overlap n377 mid 5.0bp PF 1.12 | real 1.6bp PF 1.04 no5 0.89 boot 0.79-1.37 p0.60
+CME_BTC 4h pub: all signals mean 13.1bp CI [-1.2 28.3] n708 | non-overlap n294 mid 6.7bp PF 1.16 | real 3.2bp PF 1.07 no5 0.88 boot 0.79-1.45 p0.68
+CME_BTC 4h all: all signals mean 2.3bp CI [-3.1  8. ] n5637 | non-overlap n2783 mid 7.7bp PF 1.16 | real 3.0bp PF 1.06 no5 1.03 boot 0.95-1.18 p0.84
+CME_BTC 8h IS: all signals mean 16.7bp CI [-2.2 35.9] n1222 | non-overlap n675 mid 23.2bp PF 1.31 | real 16.7bp PF 1.21 no5 1.12 boot 0.97-1.50 p0.96
+CME_BTC 8h OOS: all signals mean -6.0bp CI [-15.4   3.4] n2591 | non-overlap n898 mid 1.9bp PF 1.03 | real -2.3bp PF 0.96 no5 0.90 boot 0.81-1.15 p0.34
+CME_GC 2h IS: all signals mean 1.5bp CI [-0.7  3.8] n1287 | non-overlap n757 mid 1.3bp PF 1.10 | real 0.4bp PF 1.03 no5 0.96 boot 0.85-1.26 p0.61
+CME_GC 2h OOS: all signals mean 0.4bp CI [-2.1  3. ] n1648 | non-overlap n787 mid -2.5bp PF 0.85 | real -3.3bp PF 0.81 no5 0.74 boot 0.66-0.98 p0.01
+CME_GC 4h IS: all signals mean 1.0bp CI [-2.2  4.5] n960 | non-overlap n509 mid 0.9bp PF 1.06 | real 0.1bp PF 1.00 no5 0.92 boot 0.80-1.26 p0.50
+CME_GC 4h OOS: all signals mean -0.5bp CI [-4.5  3.7] n1126 | non-overlap n469 mid -3.8bp PF 0.84 | real -4.6bp PF 0.82 no5 0.72 boot 0.62-1.07 p0.08
+CME_GC 4h after: all signals mean -3.4bp CI [-15.5   8.9] n211 | non-overlap n90 mid -17.5bp PF 0.48 | real -18.3bp PF 0.46 no5 0.30 boot 0.26-0.81 p0.00
+CME_GC 4h pub: all signals mean -1.3bp CI [-15.   12.5] n138 | non-overlap n56 mid -9.3bp PF 0.63 | real -10.1bp PF 0.61 no5 0.32 boot 0.29-1.33 p0.11
+CME_GC 4h all: all signals mean -0.1bp CI [-2.8  2.6] n2297 | non-overlap n1068 mid -2.7bp PF 0.87 | real -3.5bp PF 0.84 no5 0.79 boot 0.71-0.99 p0.02
+CME_ES 2h IS: all signals mean -2.2bp CI [-5.4  1. ] n1058 | non-overlap n730 mid -2.4bp PF 0.88 | real -3.2bp PF 0.84 no5 0.79 boot 0.68-1.03 p0.04
+CME_ES 2h OOS: all signals mean -0.1bp CI [-3.2  2.9] n1007 | non-overlap n604 mid 0.6bp PF 1.04 | real -0.0bp PF 1.00 no5 0.90 boot 0.80-1.28 p0.52
+CME_ES 4h IS: all signals mean -3.1bp CI [-8.6  2.4] n749 | non-overlap n465 mid -4.5bp PF 0.82 | real -5.3bp PF 0.79 no5 0.72 boot 0.62-1.03 p0.04
+CME_ES 4h OOS: all signals mean 2.2bp CI [-3.   7.5] n712 | non-overlap n384 mid 2.2bp PF 1.11 | real 1.6bp PF 1.08 no5 0.94 boot 0.80-1.47 p0.69
+CME_ES 4h after: all signals mean 2.8bp CI [-4.8 11. ] n178 | non-overlap n87 mid 8.9bp PF 1.79 | real 8.4bp PF 1.74 no5 1.33 boot 1.02-3.16 p0.98
+CME_ES 4h pub: all signals mean 2.3bp CI [-6.8 12. ] n114 | non-overlap n58 mid 6.5bp PF 1.55 | real 6.1bp PF 1.51 no5 0.98 boot 0.79-3.09 p0.89
+CME_ES 4h all: all signals mean -0.2bp CI [-3.6  3.4] n1639 | non-overlap n936 mid -0.5bp PF 0.98 | real -1.2bp PF 0.95 no5 0.89 boot 0.79-1.14 p0.29
+CME_NQ 2h IS: all signals mean 2.4bp CI [-1.6  6.3] n1188 | non-overlap n776 mid 3.4bp PF 1.15 | real 3.0bp PF 1.13 no5 1.06 boot 0.94-1.38 p0.90
+CME_NQ 2h OOS: all signals mean 2.2bp CI [-1.4  5.7] n1269 | non-overlap n701 mid -0.2bp PF 0.99 | real -0.6bp PF 0.97 no5 0.91 boot 0.76-1.23 p0.42
+CME_NQ 4h IS: all signals mean 3.1bp CI [-3.3  9.7] n873 | non-overlap n519 mid 4.6bp PF 1.15 | real 4.1bp PF 1.14 no5 1.04 boot 0.90-1.43 p0.86
+CME_NQ 4h OOS: all signals mean 7.3bp CI [ 1.2 13.1] n912 | non-overlap n439 mid 7.6bp PF 1.33 | real 7.3bp PF 1.31 no5 1.18 boot 1.02-1.70 p0.98
+CME_NQ 4h after: all signals mean 1.4bp CI [-8.4 11.8] n235 | non-overlap n95 mid 0.0bp PF 1.00 | real -0.3bp PF 0.99 no5 0.70 boot 0.57-1.76 p0.49
+CME_NQ 4h pub: all signals mean 0.9bp CI [-9.8 12.7] n142 | non-overlap n61 mid 7.8bp PF 1.45 | real 7.5bp PF 1.43 no5 0.79 boot 0.70-2.97 p0.84
+CME_NQ 4h all: all signals mean 4.8bp CI [0.8 9. ] n2020 | non-overlap n1053 mid 5.4bp PF 1.20 | real 5.0bp PF 1.19 no5 1.13 boot 1.00-1.40 p0.98
+BYBIT_ETHUSDT 2h IS: all signals mean 2.6bp CI [-5.1 10.4] n660 | non-overlap n584 mid 2.3bp PF 1.09 | real -8.8bp PF 0.72 no5 0.63 boot 0.55-0.95 p0.01
+BYBIT_ETHUSDT 2h OOS: all signals mean 0.9bp CI [-3.1  5. ] n5206 | non-overlap n3258 mid 3.1bp PF 1.09 | real -7.9bp PF 0.81 no5 0.77 boot 0.73-0.90 p0.00
+BYBIT_ETHUSDT 4h IS: all signals mean 2.0bp CI [-9.  13.3] n660 | non-overlap n501 mid 0.3bp PF 1.01 | real -10.7bp PF 0.75 no5 0.65 boot 0.56-0.98 p0.02
+BYBIT_ETHUSDT 4h OOS: all signals mean -0.9bp CI [-7.2  5.4] n5205 | non-overlap n2280 mid 4.3bp PF 1.09 | real -6.7bp PF 0.88 no5 0.84 boot 0.78-0.99 p0.02
+BYBIT_ETHUSDT 4h after: all signals mean -10.9bp CI [-23.    0.6] n859 | non-overlap n513 mid -9.5bp PF 0.80 | real -20.6bp PF 0.61 no5 0.51 boot 0.45-0.80 p0.00
+BYBIT_ETHUSDT 4h pub: all signals mean -13.7bp CI [-28.4   0.6] n633 | non-overlap n375 mid -13.5bp PF 0.73 | real -24.5bp PF 0.56 no5 0.44 boot 0.40-0.79 p0.00
+BYBIT_ETHUSDT 4h all: all signals mean -1.9bp CI [-7.1  3.3] n6724 | non-overlap n3294 mid 1.6bp PF 1.03 | real -9.5bp PF 0.82 no5 0.80 boot 0.74-0.91 p0.00
+BYBIT_ETHUSDT 8h IS: all signals mean -2.1bp CI [-21.3  17.1] n660 | non-overlap n366 mid 4.8bp PF 1.09 | real -6.3bp PF 0.89 no5 0.76 boot 0.65-1.21 p0.22
+BYBIT_ETHUSDT 8h OOS: all signals mean 0.1bp CI [-9.5  9.5] n5204 | non-overlap n1522 mid 6.2bp PF 1.09 | real -4.9bp PF 0.94 no5 0.89 boot 0.80-1.09 p0.21
+BYBIT_BTCUSDT 2h IS: all signals mean -2.7bp CI [-9.4  4.2] n653 | non-overlap n597 mid -3.2bp PF 0.88 | real -14.2bp PF 0.57 no5 0.45 boot 0.43-0.75 p0.00
+BYBIT_BTCUSDT 2h OOS: all signals mean -0.9bp CI [-4.3  2.5] n3454 | non-overlap n2651 mid -0.5bp PF 0.98 | real -11.5bp PF 0.66 no5 0.64 boot 0.59-0.74 p0.00
+BYBIT_BTCUSDT 4h IS: all signals mean -4.2bp CI [-13.4   4.8] n653 | non-overlap n503 mid -5.3bp PF 0.85 | real -16.4bp PF 0.61 no5 0.52 boot 0.46-0.80 p0.00
+BYBIT_BTCUSDT 4h OOS: all signals mean -1.4bp CI [-6.4  3.7] n3454 | non-overlap n1994 mid 1.6bp PF 1.04 | real -9.4bp PF 0.78 no5 0.75 boot 0.69-0.89 p0.00
+BYBIT_BTCUSDT 4h after: all signals mean -14.0bp CI [-24.9  -3.6] n552 | non-overlap n402 mid -8.7bp PF 0.78 | real -19.7bp PF 0.56 no5 0.49 boot 0.43-0.73 p0.00
+BYBIT_BTCUSDT 4h pub: all signals mean -5.1bp CI [-16.5   5.8] n412 | non-overlap n301 mid -2.2bp PF 0.94 | real -13.2bp PF 0.69 no5 0.58 boot 0.51-0.91 p0.00
+BYBIT_BTCUSDT 4h all: all signals mean -3.3bp CI [-7.4  0.9] n4659 | non-overlap n2899 mid -1.0bp PF 0.97 | real -12.0bp PF 0.72 no5 0.70 boot 0.64-0.80 p0.00
+BYBIT_BTCUSDT 8h IS: all signals mean -4.5bp CI [-21.3  10.9] n653 | non-overlap n380 mid -6.4bp PF 0.86 | real -17.4bp PF 0.66 no5 0.57 boot 0.49-0.89 p0.00
+BYBIT_BTCUSDT 8h OOS: all signals mean -2.0bp CI [-8.8  5. ] n3453 | non-overlap n1377 mid 2.4bp PF 1.05 | real -8.6bp PF 0.85 no5 0.81 boot 0.73-1.00 p0.02

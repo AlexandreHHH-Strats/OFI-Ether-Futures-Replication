@@ -1,0 +1,8 @@
+__pycache__/
+data/
+out/
+days/
+months/
+est_*/
+*.log
+status*.json
